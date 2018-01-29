@@ -1,5 +1,3 @@
-# Mit første mini-spil
-
 Denne **Wiki** kaster lys over vejen til mit første Java-spil baseret på biblioteket **FXGL**.
 
 ## Hvad er FXGL?
