@@ -1,0 +1,5 @@
+Jeg fulgte AlmasB's guide til at lave et simpelt FXGL-spil og tilføjede efterfølgende mit eget tema og egen funktionalitet. Dels ved hjælp af at prøve mig frem, ved hjælp af logik samt min gode ven Google :-) Her følger en række screenshots af processen.
+
+![Screenshot af kildekode](https://i.imgur.com/ifEIrN3.png)
+
+![Screenshot af første GUI](https://i.imgur.com/c8gNW7t.png)
