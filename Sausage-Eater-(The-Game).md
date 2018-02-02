@@ -4,6 +4,8 @@ Jeg fulgte AlmasB's guide til at lave et simpelt FXGL-spil og tilføjede efterf�
 
 ![Screenshot af første GUI](https://i.imgur.com/c8gNW7t.png)
 
+![Screenshot af kildekode 2](https://i.imgur.com/ixCQlUP.png)
+
 ![Screenshot af revideret GUI](https://i.imgur.com/KfqDYu2.png)
 
 Herefter ophørte hjælpen fra den basale tutorial, og de efterfølgende ændringer stammer fra research og min spæde FXGL-erfaring xD
